@@ -12,7 +12,7 @@
   * select Bucket Policy
   * copy/paste json below
 
-> {
+` {
   "Version": "2012-10-17",
   "Statement": [
     {
@@ -27,4 +27,8 @@
       ]
     }
   ]
-}
+}`
+
+* deploy React app
+  * add `aws s3 sync build/ s3://example-bucket` to package.json
+  * run build and deploy `npm run-script build && npm run-script deploy`
